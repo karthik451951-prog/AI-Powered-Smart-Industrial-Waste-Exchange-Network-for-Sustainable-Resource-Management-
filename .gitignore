@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Build outputs
+dist/
+dist-ssr/
+
+# Python / AI Service
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ai-service/model/
+
+# Uploaded user/test files
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Datasets (2,527 images / ~43 MB - remove this line if you want datasets tracked in Git)
+datasets/
+
+# Logs & OS/Editor files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
